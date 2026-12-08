@@ -432,7 +432,7 @@ pub const TERM_TYPES: &[&str] = &[
 ];
 
 /// Values accepted for [`Settings::language`]; `system` plus every bundled UI locale.
-pub const LANGUAGES: &[&str] = &["system", "en", "ru"];
+pub const LANGUAGES: &[&str] = &["system", "en", "es", "ru"];
 
 const MAX_SHORTCUTS: usize = 256;
 const MAX_SHORTCUT_LEN: usize = 48;
